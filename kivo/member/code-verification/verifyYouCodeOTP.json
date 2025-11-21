@@ -1,0 +1,37 @@
+{
+  "name": "verifyYouCodeOTP",
+  "request": {
+    "type": "http",
+    "url": "http://localhost:3003/api/member/verifycode?username=basit",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [
+      {
+        "id": 0,
+        "key": "username",
+        "value": "basit",
+        "isEnabled": true
+      }
+    ],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n    \"verifyCode\":\"347838\"\r\n}",
+    "bodyContainer": {
+      "text": "{\r\n    \"verifyCode\":\"347838\"\r\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

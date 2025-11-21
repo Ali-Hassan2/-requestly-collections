@@ -1,0 +1,37 @@
+{
+  "name": "editBlogWithUser",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/blogs/editblog?blog_id=68d41e74ff665765ffdb24bd",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "PATCH",
+    "queryParams": [
+      {
+        "id": 0,
+        "key": "blog_id",
+        "value": "68d41e74ff665765ffdb24bd",
+        "isEnabled": true
+      }
+    ],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n    \"title\":\"BLOGGGG !!! ADDED\"\r\n}",
+    "bodyContainer": {
+      "text": "{\r\n    \"title\":\"BLOGGGG !!! ADDED\"\r\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

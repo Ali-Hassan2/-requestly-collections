@@ -1,0 +1,36 @@
+{
+  "name": "addRoomRulesforOwner",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/rooms/mdmr/addroomrules/descriptions/68e74b164392b8d9fe1df372",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Authorization",
+        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZDdmNTNhZjRkZjZjZmZkOTViZjUwYiIsImlhdCI6MTc1OTg1NDIxNCwiZXhwIjoxNzkxMzkwMjE0fQ.7L0S2iRbSMwoHl76v3Oz3b7I99VgKsAskSjQDe-odP0",
+        "isEnabled": true
+      },
+      {
+        "id": 1,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n    \"content\":\"roomali rules added please avoid sensitive content.\"\r\n}",
+    "bodyContainer": {
+      "text": "{\r\n    \"content\":\"roomali rules added please avoid sensitive content.\"\r\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

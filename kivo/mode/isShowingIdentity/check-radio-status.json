@@ -1,0 +1,21 @@
+{
+  "name": "check-radio-status",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/api/is-showing-identity/check-radio",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "GET",
+    "queryParams": [],
+    "headers": [],
+    "body": null,
+    "contentType": "text/plain",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    },
+    "pathVariables": []
+  }
+}

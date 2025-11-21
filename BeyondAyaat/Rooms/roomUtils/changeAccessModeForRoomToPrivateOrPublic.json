@@ -1,0 +1,36 @@
+{
+  "name": "changeAccessModeForRoomToPrivateOrPublic",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/rooms/mdmr/changeaccessmode/68e74b164392b8d9fe1df372",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "PATCH",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Authorization",
+        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZDdmNTNhZjRkZjZjZmZkOTViZjUwYiIsImlhdCI6MTc2MDA5MTk3OCwiZXhwIjoxNzkxNjI3OTc4fQ.bd1gkCNKRC0SueF8IyxqMV2Op3qsTPce5CAXjdrqcNI",
+        "isEnabled": true
+      },
+      {
+        "id": 1,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n    \"status\":\"private\"\r\n}",
+    "bodyContainer": {
+      "text": "{\r\n    \"status\":\"private\"\r\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

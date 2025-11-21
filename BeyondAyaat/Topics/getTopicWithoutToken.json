@@ -1,0 +1,21 @@
+{
+  "name": "getTopicWithoutToken",
+  "request": {
+    "type": "http",
+    "url": "http://localhost:3004/topics/gettopics",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "GET",
+    "queryParams": [],
+    "headers": [],
+    "body": null,
+    "bodyContainer": {},
+    "contentType": "text/plain",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

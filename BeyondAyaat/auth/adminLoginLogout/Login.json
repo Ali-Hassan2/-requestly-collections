@@ -1,0 +1,30 @@
+{
+  "name": "Login",
+  "request": {
+    "type": "http",
+    "url": "http://localhost:3004/admin/login",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\n    \"email\":\"ali1@alito.com\",\n    \"password\":\"ali123\"\n}",
+    "bodyContainer": {
+      "text": "{\n    \"email\":\"ali1@alito.com\",\n    \"password\":\"ali123\"\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

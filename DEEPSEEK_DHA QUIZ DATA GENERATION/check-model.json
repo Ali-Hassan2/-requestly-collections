@@ -1,0 +1,36 @@
+{
+  "name": "check-model",
+  "request": {
+    "type": "http",
+    "url": "https://openrouter.ai/api/v1/chat/completions",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Authorization",
+        "value": "Bearer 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",
+        "isEnabled": true
+      },
+      {
+        "id": 1,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n  \"model\": \"gpt-4.1-mini\",\r\n  \"messages\": [\r\n    {\r\n      \"role\": \"user\",\r\n      \"content\": \"Generate 20 multiple-choice quiz questions in JSON format. Each question must have: id (number), question (string), options (array of 4 strings), answer (string, must be one of the options). Return the response as a valid JSON array like this: [{\\\"id\\\":1,\\\"question\\\":\\\"Sample question?\\\",\\\"options\\\":[\\\"Option1\\\",\\\"Option2\\\",\\\"Option3\\\",\\\"Option4\\\"],\\\"answer\\\":\\\"Option1\\\"}]\"\r\n    }\r\n  ],\r\n  \"max_tokens\": 1500\r\n}",
+    "bodyContainer": {
+      "text": "{\r\n  \"model\": \"gpt-4.1-mini\",\r\n  \"messages\": [\r\n    {\r\n      \"role\": \"user\",\r\n      \"content\": \"Generate 20 multiple-choice quiz questions in JSON format. Each question must have: id (number), question (string), options (array of 4 strings), answer (string, must be one of the options). Return the response as a valid JSON array like this: [{\\\"id\\\":1,\\\"question\\\":\\\"Sample question?\\\",\\\"options\\\":[\\\"Option1\\\",\\\"Option2\\\",\\\"Option3\\\",\\\"Option4\\\"],\\\"answer\\\":\\\"Option1\\\"}]\"\r\n    }\r\n  ],\r\n  \"max_tokens\": 1500\r\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

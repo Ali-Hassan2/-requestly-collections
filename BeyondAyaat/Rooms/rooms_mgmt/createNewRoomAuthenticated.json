@@ -1,0 +1,49 @@
+{
+  "name": "createNewRoomAuthenticated",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/rooms/mdmr/createnewroom?topicId=68acad6ea2a84c8b3d4d37f0&subtopicId=6888d9e14bc0c2d458625995",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [
+      {
+        "id": 0,
+        "key": "topicId",
+        "value": "68acad6ea2a84c8b3d4d37f0",
+        "isEnabled": true
+      },
+      {
+        "id": 1,
+        "key": "subtopicId",
+        "value": "6888d9e14bc0c2d458625995",
+        "isEnabled": true
+      }
+    ],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Authorization",
+        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZDdmNTNhZjRkZjZjZmZkOTViZjUwYiIsImlhdCI6MTc1OTg1NDIxNCwiZXhwIjoxNzkxMzkwMjE0fQ.7L0S2iRbSMwoHl76v3Oz3b7I99VgKsAskSjQDe-odP0",
+        "isEnabled": true
+      },
+      {
+        "id": 1,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n    \"title\":\"Roomali Private\",\r\n    \"description\":\"The room is first and includes the people who should not be in the room. Thanks. This is a private Room Bro\",\r\n    \"isPublic\":true,\r\n    \"requests\":[],\r\n    \"memeber\":[]\r\n}",
+    "bodyContainer": {
+      "text": "{\r\n    \"title\":\"Roomali Private\",\r\n    \"description\":\"The room is first and includes the people who should not be in the room. Thanks. This is a private Room Bro\",\r\n    \"isPublic\":true,\r\n    \"requests\":[],\r\n    \"memeber\":[]\r\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

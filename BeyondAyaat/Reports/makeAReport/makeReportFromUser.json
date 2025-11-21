@@ -1,0 +1,36 @@
+{
+  "name": "makeReportFromUser",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/reports/rc/makereport/68d7f53af4df6cffd95bf50b",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Authorization",
+        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZDZiY2E2NWIwNGRiZTE3MjI5ZDA2ZSIsImlhdCI6MTc1ODk4MjAyNiwiZXhwIjoxNzkwNTE4MDI2fQ.755onx1B9OC5_QOQErWsf8t27_VWLVCCfsHdGPBdLD4",
+        "isEnabled": true
+      },
+      {
+        "id": 1,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n    \"reason\":\"Sharing private information\"\r\n}",
+    "bodyContainer": {
+      "text": "{\r\n    \"reason\":\"Sharing private information\"\r\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "SignUp",
+  "request": {
+    "type": "http",
+    "url": "http://localhost:3004/user/signup",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\n    \"first_name\":\"ali\",\n    \"last_name\":\"haxan\",\n    \"email\":\"alihaxan1@ba.com\",\n    \"password\":\"12345678\"\n}",
+    "bodyContainer": {
+      "text": "{\n    \"first_name\":\"ali\",\n    \"last_name\":\"haxan\",\n    \"email\":\"alihaxan1@ba.com\",\n    \"password\":\"12345678\"\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

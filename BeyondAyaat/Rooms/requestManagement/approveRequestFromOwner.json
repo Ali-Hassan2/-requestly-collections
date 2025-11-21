@@ -1,0 +1,21 @@
+{
+  "name": "approveRequestFromOwner",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/rooms/mdmr/acceptuserroomrequest/room/68e91427e7a8fb48c22400c0/user/68972f36de230b0c70343b23",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "PUT",
+    "queryParams": [],
+    "headers": [],
+    "body": null,
+    "bodyContainer": {},
+    "contentType": "text/plain",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

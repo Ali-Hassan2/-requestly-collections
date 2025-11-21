@@ -1,0 +1,21 @@
+{
+  "name": "toggle-radio",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/api/is-showing-identity/toggle-radio",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [],
+    "body": null,
+    "contentType": "text/plain",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    },
+    "pathVariables": []
+  }
+}

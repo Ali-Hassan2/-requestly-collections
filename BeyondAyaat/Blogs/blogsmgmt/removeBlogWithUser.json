@@ -1,0 +1,28 @@
+{
+  "name": "removeBlogWithUser",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/blogs/removeblog?blog_id=68d41e74ff665765ffdb24b1",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "DELETE",
+    "queryParams": [
+      {
+        "id": 0,
+        "key": "blog_id",
+        "value": "68d41e74ff665765ffdb24b1",
+        "isEnabled": true
+      }
+    ],
+    "headers": [],
+    "body": null,
+    "bodyContainer": {},
+    "contentType": "text/plain",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

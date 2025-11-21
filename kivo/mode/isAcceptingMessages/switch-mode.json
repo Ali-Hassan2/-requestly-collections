@@ -1,0 +1,36 @@
+{
+  "name": "switch-mode",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/api/mode/toggle",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Cookie",
+        "value": "next-auth.session-token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..z-1aOo0FMRvdcbPn.4Lnw4vvTmbddHFpDQj2uykZKftbZh9C7fpX5N76oR67XUUC8iQn8YTbYf1lfPAqpTEnVFp4ZH2kj6P6b2er14jRh1WVpP1JJhFXhifYvLLYTlO4DkwrQZCtZZ-harp4jJVwUR2V22XXNwcqehuqcA208YLb0f95aw3REwmg1p7jOmkyHfgcYWlAQQV5cPxXrpQuRr7ianluXNva4I5Ucb-FEIZCiK588bcyptXy5t5i9OL81Pg.u4OtDCEhwRzW9UkpMCHItg",
+        "isEnabled": true
+      },
+      {
+        "id": 1,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n    \"accm\":false\r\n}",
+    "bodyContainer": {
+      "text": "{\r\n    \"accm\":false\r\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

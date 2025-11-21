@@ -1,0 +1,37 @@
+{
+  "name": "checkIsUsernameUnique",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/api/member/isusernameunique?username=faaizali",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "GET",
+    "queryParams": [
+      {
+        "id": 0,
+        "key": "username",
+        "value": "faaizali",
+        "isEnabled": true
+      }
+    ],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Content-Type",
+        "value": "text/plain",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n    \"username\":\"faaizali\",\r\n    \"password\":\"Faiz.1234\"\r\n}",
+    "bodyContainer": {
+      "text": "{\r\n    \"username\":\"faaizali\",\r\n    \"password\":\"Faiz.1234\"\r\n}"
+    },
+    "contentType": "text/plain",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

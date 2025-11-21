@@ -1,0 +1,30 @@
+{
+  "name": "x-procceed",
+  "request": {
+    "type": "http",
+    "url": "http://localhost:3003/api/member/auth/signin/twitter",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "GET",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n    \"email\":\"alihassan26032004@gmail.com\",\r\n    \"password\":\"Ali.hassan1234\"\r\n}",
+    "bodyContainer": {
+      "text": "{\r\n    \"email\":\"alihassan26032004@gmail.com\",\r\n    \"password\":\"Ali.hassan1234\"\r\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

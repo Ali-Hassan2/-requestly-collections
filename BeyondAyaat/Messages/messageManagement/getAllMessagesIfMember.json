@@ -1,0 +1,36 @@
+{
+  "name": "getAllMessagesIfMember",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/msg/68ea78f752bd89590ac3ae03/messages",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "GET",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Authorization",
+        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OTcyZjM2ZGUyMzBiMGM3MDM0M2IyMyIsImlhdCI6MTc1NDc2OTE5MywiZXhwIjoxNzg2MzA1MTkzfQ.IIQfQW6-9Qxv4RRJ4bVYFwjBCvwDnk5TOxV3Ce8vsTY",
+        "isEnabled": true
+      },
+      {
+        "id": 1,
+        "key": "Content-Type",
+        "value": "text/plain",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n    \"content\":\"first message from owner ali\"\r\n}",
+    "bodyContainer": {
+      "text": "{\r\n    \"content\":\"first message from owner ali\"\r\n}"
+    },
+    "contentType": "text/plain",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

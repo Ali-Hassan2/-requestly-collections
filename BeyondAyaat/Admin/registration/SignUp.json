@@ -1,0 +1,30 @@
+{
+  "name": "SignUp",
+  "request": {
+    "type": "http",
+    "url": "http://localhost:3004/admin/signup",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\n    \"first_name\":\"awais\",\n    \"last_name\":\"amjad\",\n    \"email\":\"awaisamjad1@ba.com\",\n    \"password\":\"12345678\"\n}\n// $2b$10$Q2kovIaCWRAGL.mNP3dsgexPWTcxW7gH.HpaUQsUOBzP4xUpixFy.",
+    "bodyContainer": {
+      "text": "{\n    \"first_name\":\"awais\",\n    \"last_name\":\"amjad\",\n    \"email\":\"awaisamjad1@ba.com\",\n    \"password\":\"12345678\"\n}\n// $2b$10$Q2kovIaCWRAGL.mNP3dsgexPWTcxW7gH.HpaUQsUOBzP4xUpixFy."
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "customizeUserProfileWithUser",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/userprofile/ba/customizeyourprofile",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Authorization",
+        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZDdmNTNhZjRkZjZjZmZkOTViZjUwYiIsImlhdCI6MTc1ODk4MzUyMSwiZXhwIjoxNzkwNTE5NTIxfQ.3DDrri1z6HASGiZ1mILhCE5tx6T2MY03vwEEqVTRtvo",
+        "isEnabled": true
+      },
+      {
+        "id": 1,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n  \"bio\": \"this matters not\",\r\n  \"location\": \"Kotli\",\r\n  \"contactNumber\": \"2222\",\r\n  \"status\": \"active\",\r\n  \"profession\": \"teacher\",\r\n  \"education\": \"PHD DOCTOR\",\r\n  \"socialMediaLinks\": {\r\n    \"facebook\": \"www.facebook.com\",\r\n    \"instagram\": \"www.instagram.com\"\r\n  }\r\n}\r\n",
+    "bodyContainer": {
+      "text": "{\r\n  \"bio\": \"this matters not\",\r\n  \"location\": \"Kotli\",\r\n  \"contactNumber\": \"2222\",\r\n  \"status\": \"active\",\r\n  \"profession\": \"teacher\",\r\n  \"education\": \"PHD DOCTOR\",\r\n  \"socialMediaLinks\": {\r\n    \"facebook\": \"www.facebook.com\",\r\n    \"instagram\": \"www.instagram.com\"\r\n  }\r\n}\r\n"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "rejectAsReceiver",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/api/request/ro/cancelrequestreceiver?requestId=",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [
+      {
+        "id": 0,
+        "key": "requestId",
+        "value": "",
+        "isEnabled": true
+      }
+    ],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Cookie",
+        "value": "next-auth.session-token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..cCRGjDZg61r9PT3W.LqaZ0DvB8SlzmY7OWPcaUljdiH-8aXtIO_iquflBFd5UHWcXpqjiZjxZy7zBtzV55b1lBn93i02-lNdgJiNjoFybnXcq0eO03x6-6m52nqZsk7IKlArcZDf__Q-jEgXmylzu3eSj6lDBoHwuvX_eQKUyn9dX2NnUcuCaIxY_KpINXsxMP8bFg4SkrAGyiQb-xyiWe7cqezbCK7PtSzbJQ7VkrSBLMsZ7thPxDjVqkiotGWMxLXo.CYwPp9cbmpJziiqhcnuxCg",
+        "isEnabled": true
+      },
+      {
+        "id": 1,
+        "key": "Content-Type",
+        "value": "text/plain",
+        "isEnabled": true
+      }
+    ],
+    "body": "// TODO: as basit remove request from the sender",
+    "bodyContainer": {
+      "text": "// TODO: as basit remove request from the sender"
+    },
+    "contentType": "text/plain",
+    "auth": {
+      "currentAuthType": "NO_AUTH",
+      "authConfigStore": {}
+    }
+  }
+}

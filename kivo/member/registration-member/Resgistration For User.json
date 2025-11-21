@@ -1,0 +1,30 @@
+{
+  "name": "Resgistration For User",
+  "request": {
+    "type": "http",
+    "url": "http://localhost:3003/api/member/signup",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\r\n    \"username\":\"basit\",\r\n    \"email\":\"peakyb426@gmail.com\",\r\n    \"password\":\"Basit.1234\"\r\n}",
+    "bodyContainer": {
+      "text": "{\r\n    \"username\":\"basit\",\r\n    \"email\":\"peakyb426@gmail.com\",\r\n    \"password\":\"Basit.1234\"\r\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

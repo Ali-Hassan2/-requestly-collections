@@ -1,0 +1,21 @@
+{
+  "name": "getAllReportsAgainstMe",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/reports/rc/makereport/getreportsagainstme",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [],
+    "body": null,
+    "bodyContainer": {},
+    "contentType": "text/plain",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

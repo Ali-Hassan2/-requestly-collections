@@ -1,0 +1,56 @@
+{
+  "name": "writeDraftBlogWithUser",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/blogs/writeDraft",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Authorization",
+        "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OTcyZjM2ZGUyMzBiMGM3MDM0M2IyMyIsImlhdCI6MTc1ODcwMzc5MiwiZXhwIjoxNzkwMjM5NzkyfQ.uK-RRrUwiA7o2YO3F7hT7SPAelCyKDo-o6ul2ZqkHeU",
+        "isEnabled": true
+      }
+    ],
+    "body": [
+      {
+        "id": 1762701545183,
+        "key": "",
+        "value": "",
+        "isEnabled": true
+      },
+      {
+        "id": 1762701545183,
+        "key": "",
+        "value": "",
+        "isEnabled": true
+      }
+    ],
+    "bodyContainer": {
+      "form": [
+        {
+          "id": 1762701545183,
+          "key": "",
+          "value": "",
+          "isEnabled": true
+        },
+        {
+          "id": 1762701545183,
+          "key": "",
+          "value": "",
+          "isEnabled": true
+        }
+      ]
+    },
+    "contentType": "application/x-www-form-urlencoded",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

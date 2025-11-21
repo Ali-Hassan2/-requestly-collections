@@ -1,0 +1,34 @@
+{
+  "name": "deleteCommentByUser",
+  "request": {
+    "type": "http",
+    "url": "{{base_url}}/blogs/deletecomment?blog_id=68d41e74ff665765ffdb24bd&comment_id=68d41e74ff665765ffdb24be",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "DELETE",
+    "queryParams": [
+      {
+        "id": 0,
+        "key": "blog_id",
+        "value": "68d41e74ff665765ffdb24bd",
+        "isEnabled": true
+      },
+      {
+        "id": 1,
+        "key": "comment_id",
+        "value": "68d41e74ff665765ffdb24be",
+        "isEnabled": true
+      }
+    ],
+    "headers": [],
+    "body": null,
+    "bodyContainer": {},
+    "contentType": "text/plain",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

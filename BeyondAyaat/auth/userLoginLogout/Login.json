@@ -1,0 +1,30 @@
+{
+  "name": "Login",
+  "request": {
+    "type": "http",
+    "url": "http://localhost:3004/user/login",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "POST",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 0,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": "{\n    \"email\":\"alihaxan1@ba.com\",\n    \"password\":\"12345678\"\n}",
+    "bodyContainer": {
+      "text": "{\n    \"email\":\"alihaxan1@ba.com\",\n    \"password\":\"12345678\"\n}"
+    },
+    "contentType": "application/json",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    }
+  }
+}

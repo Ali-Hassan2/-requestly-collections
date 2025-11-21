@@ -1,0 +1,34 @@
+{
+  "name": "get-blocks",
+  "request": {
+    "type": "http",
+    "url": "http://localhost:3003/api/block/get-all-blocks",
+    "scripts": {
+      "preRequest": "",
+      "postResponse": ""
+    },
+    "method": "GET",
+    "queryParams": [],
+    "headers": [
+      {
+        "id": 1763632272419,
+        "key": "Cookie",
+        "value": "next-auth.session-token=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIn0..z-1aOo0FMRvdcbPn.4Lnw4vvTmbddHFpDQj2uykZKftbZh9C7fpX5N76oR67XUUC8iQn8YTbYf1lfPAqpTEnVFp4ZH2kj6P6b2er14jRh1WVpP1JJhFXhifYvLLYTlO4DkwrQZCtZZ-harp4jJVwUR2V22XXNwcqehuqcA208YLb0f95aw3REwmg1p7jOmkyHfgcYWlAQQV5cPxXrpQuRr7ianluXNva4I5Ucb-FEIZCiK588bcyptXy5t5i9OL81Pg.u4OtDCEhwRzW9UkpMCHItg",
+        "isEnabled": true
+      },
+      {
+        "id": 1763632301431,
+        "key": "Content-Type",
+        "value": "application/json",
+        "isEnabled": true
+      }
+    ],
+    "body": null,
+    "contentType": "text/plain",
+    "auth": {
+      "currentAuthType": "INHERIT",
+      "authConfigStore": {}
+    },
+    "pathVariables": []
+  }
+}
